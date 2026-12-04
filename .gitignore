@@ -29,3 +29,7 @@ npm-debug.log*
 /platforms
 /plugins
 /www
+.npmrc
+google-services.json
+.firebase/
+.gradle/
